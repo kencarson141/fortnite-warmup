@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZR Demitra — Fortnite Charge Warm-Up</title>
+<style>
+  :root {
+    --bg: #0b0f16;
+    --card: #0f1720;
+    --ps5-green: #00ff00;
+    --ps5-red: #ff0000;
+    --accent: #00ff6a;
+    --accent-alt: #ff007f;
+    --text: #e6eef8;
+    --muted: #9aa9c7;
+    --radius: 14px;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace;
+  }
+  body {
+    margin: 0; padding: 1rem; background: var(--bg); color: var(--text);
+    font-family: Arial, sans-serif;
+  }
+  h1 {
+    color: var(--accent);
+    text-shadow: 0 0 8px var(--accent);
+  }
+  p.note {
+    background: var(--card);
+    padding: 1rem;
+    border-radius: var(--radius);
+    box-shadow: 0 0 12px var(--accent-alt);
+    max-width: 700px;
+  }
+  ul {
+    max-width: 700px;
+    padding-left: 20px;
+  }
+  li {
+    margin-bottom: 0.7rem;
+  }
+  .map-code {
+    font-family: var(--mono);
+    background: rgba(0,255,106,0.15);
+    padding: 3px 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: var(--accent);
+    user-select: all;
+  }
+  .map-code:hover {
+    background: rgba(255,0,127,0.15);
+    color: var(--accent-alt);
+  }
+  footer {
+    margin-top: 3rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+  <h1>ZR Demitra — Fortnite Charge Warm-Up</h1>
+  <p>Follow this routine to get your aim, building, and editing sharp for Fortnite!</p>
+
+  <p class="note"><strong>PC users:</strong> To get colors similar to PS5 green-red full intensity, set your Windows color correction under <em>Settings &gt; Accessibility &gt; Color filters</em> to <em>Green-Red</em> with full intensity.</p>
+
+  <h2>Warm-Up Routine:</h2>
+  <ul>
+    <li><strong>Aim Training (Close Range)</strong> — 6 min — Map Code: <span class="map-code" onclick="copyText('8022-6842-4965')">8022-6842-4965</span></li>
+    <li><strong>Tracking (Mid Range)</strong> — 4 min — Map Code: <span class="map-code" onclick="copyText('2746-3682-6541')">2746-3682-6541</span></li>
+    <li><strong>Editing Speed & Accuracy</strong> — 5 min — Map Code: <span class="map-code" onclick="copyText('6241-5290-4567')">6241-5290-4567</span></li>
+    <li><strong>Piece Control & Box Fights</strong> — 5 min — Map Code: <span class="map-code" onclick="copyText('1997-0442-4892')">1997-0442-4892</span></li>
+    <li><strong>Building & Retakes</strong> — 5 min — Map Code: <span class="map-code" onclick="copyText('5794-0661-2300')">5794-0661-2300</span></li>
+  </ul>
+
+  <footer>© ZR Demitra</footer>
+
+<script>
+  function copyText(text) {
+    navigator.clipboard.writeText(text).then(() => {
+      alert('Map code copied: ' + text);
+    });
+  }
+</script>
+</body>
+</html>
